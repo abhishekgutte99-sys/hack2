@@ -1,0 +1,6 @@
+{
+  "name": "AegisRelief",
+  "description": "AI-powered multi-agent emergency response and supply chain coordination platform for autonomous disaster logistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
